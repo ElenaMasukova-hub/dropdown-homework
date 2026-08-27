@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Выпадающий список</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Первый дропдаун -->
+    <div class="dropdown">
+        <div class="dropdown__value">JavaScript</div>
+        <ul class="dropdown__list">
+            <li class="dropdown__item">
+                <a href="#" class="dropdown__link">JavaScript</a>
+            </li>
+            <li class="dropdown__item">
+                <a href="#" class="dropdown__link">PHP</a>
+            </li>
+            <li class="dropdown__item">
+                <a href="#" class="dropdown__link">Python</a>
+            </li>
+            <li class="dropdown__item">
+                <a href="#" class="dropdown__link">Fortran</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Второй дропдаун (для проверки нескольких) -->
+    <div class="dropdown">
+        <div class="dropdown__value">Выберите</div>
+        <ul class="dropdown__list">
+            <li class="dropdown__item">
+                <a href="#" class="dropdown__link">Option 1</a>
+            </li>
+            <li class="dropdown__item">
+                <a href="#" class="dropdown__link">Option 2</a>
+            </li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

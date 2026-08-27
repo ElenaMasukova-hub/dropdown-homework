@@ -1,0 +1,44 @@
+.dropdown {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.dropdown__value {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #007bff;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.dropdown__list {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 0;
+    background: #f8f9fa;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 150px;
+}
+
+.dropdown__list_active {
+    display: block;
+}
+
+.dropdown__item {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.dropdown__item:hover {
+    background: #e9ecef;
+}
+
+.dropdown__link {
+    text-decoration: none;
+    color: black;
+    display: block;
+}
